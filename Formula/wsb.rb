@@ -2,21 +2,20 @@
 class Wsb < Formula
   desc "Workspace tools for git across submodules, version stamping, GitHub, and the workbench"
   homepage "https://github.com/jowharshamshiri/wsb"
-  version "1.688.28724"
+  version "1.1052.43253"
   license "Apache-2.0"
 
   on_macos do
-    url "https://releases.bahramj.com/wsb/release/1.688.28724/wsb-1.688.28724-darwin-arm64.tar.gz"
-    sha256 "9b6639c21e35dba900d359ec55d62e3a9f4fde31cf08015c8cfaaeb3def69d28"
+    url "https://releases.bahramj.com/wsb/release/1.1052.43253/wsb-1.1052.43253-darwin-arm64.tar.gz"
+    sha256 "a20bba1e76f40e341f1f241f51333a84507be5a67c87dc0e7d38a8790af9151e"
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://releases.bahramj.com/wsb/release/1.688.28724/wsb-1.688.28724-linux-arm64.tar.gz"
-      sha256 "6f8fcea64bcb3c4e2d0bf4be3fdb2bff8c5995b635fd26a8baa7b37d08b18f66"
+      odie "wsb 1.1052.43253 is not built for Linux on arm64: build it from source"
     else
-      url "https://releases.bahramj.com/wsb/release/1.688.28724/wsb-1.688.28724-linux-x86_64.tar.gz"
-      sha256 "beaa1492f73e4308cc2c88d94c209705c8c9889035628de9c4221697f8e76633"
+      url "https://releases.bahramj.com/wsb/release/1.1052.43253/wsb-1.1052.43253-linux-x86_64.tar.gz"
+      sha256 "a34960eab4f1d5323a0dea47d42c35d09159dfd5423770eddd2bc7b986a98d50"
     end
   end
 
