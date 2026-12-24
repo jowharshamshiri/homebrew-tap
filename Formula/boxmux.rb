@@ -2,25 +2,25 @@
 class Boxmux < Formula
   desc "Terminal dashboards and tools described in YAML"
   homepage "https://github.com/jowharshamshiri/boxmux"
-  version "0.316.0"
+  version "0.319.34"
   license "MIT"
 
   on_macos do
-    url "https://releases.bahramj.com/boxmux/release/0.316.0/boxmux-0.316.0-darwin-arm64.tar.gz"
-    sha256 "74f13cda04317b6454e2f8eb7517ba9a7a0c5fdd8869993ac42647fcf1d1c800"
+    url "https://releases.bahramj.com/boxmux/release/0.319.34/boxmux-0.319.34-darwin-arm64.tar.gz"
+    sha256 "01c53e23ffd60c8457b351216788f0ecc4219cc3eaac75583938010aa304d26f"
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      odie "boxmux 0.316.0 is not built for Linux on arm64: build it from source"
+      odie "boxmux 0.319.34 is not built for Linux on arm64: build it from source"
     else
-      url "https://releases.bahramj.com/boxmux/release/0.316.0/boxmux-0.316.0-linux-x86_64.tar.gz"
-      sha256 "d661666d68ba85917f09fa0b2224c3d3b0e7e760ac7ca5b9726444f5e7a8aef9"
+      url "https://releases.bahramj.com/boxmux/release/0.319.34/boxmux-0.319.34-linux-x86_64.tar.gz"
+      sha256 "b013d6902846b3501db31a064047bb52203429898dbaced307fadc01954d7057"
     end
   end
 
   def install
-    # The archive extracts to boxmux/{boxmux,LICENSE,README.md,layouts,examples}, and
+    # The archive extracts to boxmux/{boxmux,LICENSE,README.md,THIRD-PARTY-NOTICES,layouts,examples}, and
     # Homebrew runs this from inside that one directory.
     libexec.install Dir["*"]
     # Says that Homebrew installed this boxmux, by the path that outlives each version (opt, not
