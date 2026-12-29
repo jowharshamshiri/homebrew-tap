@@ -2,20 +2,20 @@
 class Boxmux < Formula
   desc "Terminal dashboards and tools described in YAML"
   homepage "https://github.com/jowharshamshiri/boxmux"
-  version "0.319.34"
+  version "0.323.126"
   license "MIT"
 
   on_macos do
-    url "https://releases.bahramj.com/boxmux/release/0.319.34/boxmux-0.319.34-darwin-arm64.tar.gz"
-    sha256 "01c53e23ffd60c8457b351216788f0ecc4219cc3eaac75583938010aa304d26f"
+    url "https://releases.bahramj.com/boxmux/release/0.323.126/boxmux-0.323.126-darwin-arm64.tar.gz"
+    sha256 "a92682ca9735b19d9a40b17e40b2bd49afb50d760e14fff210b20e378a653694"
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      odie "boxmux 0.319.34 is not built for Linux on arm64: build it from source"
+      odie "boxmux 0.323.126 is not built for Linux on arm64: build it from source"
     else
-      url "https://releases.bahramj.com/boxmux/release/0.319.34/boxmux-0.319.34-linux-x86_64.tar.gz"
-      sha256 "b013d6902846b3501db31a064047bb52203429898dbaced307fadc01954d7057"
+      url "https://releases.bahramj.com/boxmux/release/0.323.126/boxmux-0.323.126-linux-x86_64.tar.gz"
+      sha256 "6ab38a693c357ce39ef9b4bd8a1849e08cdab273b4b77451b4d2837e7f413776"
     end
   end
 
